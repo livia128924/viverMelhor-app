@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "93ce42e6-be2b-4679-b254-18b972c9ab6e"
+      }
+    },
+    "owner": "viver-melhor"
   }
 }
